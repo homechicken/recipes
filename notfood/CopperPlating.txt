@@ -1,0 +1,18 @@
+Copper plating
+
+Used to hide silver solder lines on copper items
+
+5v power supply (cell phone charger, etc)
+Piece of copper for the positive lead to sit in the solution
+
+Negative end attaches to the item you are plating
+
+Fill a glass jar with distilled vinegar + zep root kill
+A small amount of salt
+
+Clean the item first (use the pickling bath). Attach negative end to item, put positive copper electrode in liquid also.
+Apply 5v, you should start seeing bubbles form on the item. Use in a ventilated area. Run for 10-15 minutes, unplug your power and check the item's progress. Shake off any distillates. Neutralize in water/baking soda bath, wipe clean.
+
+You can also take a piece of steel wool, fan it out, and wrap your item in the wool. Drop that into the solution with no power. Check after 10-15 minutes.
+
+All this can be done in your copper pickling solution as well since it pulls copper off the item, but it may not have enough concentration of copper depending on how saturated it is.
